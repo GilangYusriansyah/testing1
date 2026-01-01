@@ -1,0 +1,186 @@
+.arc-wrapper{
+	position: relative;
+	margin: 0px auto;
+	font-family: 'Montserrat', serif;
+	text-transform: uppercase;
+	width: 500px;
+	height: 360px;
+}
+.arc-wrapper:before{
+	content: '';
+	position: absolute;
+	width: 340px;
+	height: 340px;
+	background: #F5E9BC url(../images/noise.png) repeat top left;
+	border: 10px solid #452716;
+	border-radius: 50%;
+	box-shadow: 0px 0px 9px 4px rgba(0,0,0,0.3);
+	top: 50%;
+	left: 50%;
+	margin: -180px 0 0 -180px;
+}
+.arc-wrapper:after{
+	content: 'A';
+	color: #F5E9BC;
+	line-height: 210px;
+	width: 240px;
+	height: 240px;
+	background: #452716 url(../images/noise.png) repeat top left;
+	border-radius: 50%;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	margin: -120px 0 0 -120px;
+	font-family: 'Sail', serif;
+	text-transform: none;
+	font-size: 138px;
+	text-shadow: 0px 0px 1px #F5E9BC;
+	text-indent: -25px;
+}
+.arc-wrapper h3{
+	position: absolute;
+	width: 100%;
+	top: 0;
+	left: 0;
+	font-size: 28px;
+	margin-top: 16px;
+	color: #D26A44;
+	letter-spacing: -4px;
+	text-shadow: 1px 1px 1px #954c04;
+}
+.arc-wrapper h4{
+	position: absolute;
+	z-index: 10;
+	width: 100%;
+	font-size: 39px;
+	bottom: 10px;
+	color: #fff;
+	text-shadow: 1px 1px 1px rgba(0,0,0,0.2);
+	font-family: 'Concert One', serif;
+}
+.arc-wrapper h4 span{
+	background: #D26A44;
+	padding: 3px;
+	width: 40px;
+	height: 40px;
+	text-align: center;
+	line-height: 40px;
+	border-radius: 50%;
+	margin: 0 -3px 0px -3px;
+}
+.arc-wrapper h4 span.empty{
+	background: transparent;
+	width: 4px;
+}
+.example h3{
+	font-family: 'Concert One', serif;
+	text-transform: uppercase;
+	text-shadow: 1px 1px 1px rgba(0,0,0,0.2);
+	color: #F8ECBF;
+	font-size: 40px;
+}
+#example2{
+	margin-top: 80px;
+}
+#example4{
+	margin-top: 120px;
+}
+.profile{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:url('../images/bg-new.jpg') center/cover no-repeat;
+}
+.profile-card{
+width:320px;
+background:#fff;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 20px 40px rgba(0,0,0,.3);
+text-align:center;
+}
+.profile-img{
+width:100%;
+height:380px;
+object-fit:cover;
+}
+.profile-content{padding:1.5rem;}
+.ig-btn{
+display:inline-flex;
+width:45px;
+height:45px;
+border-radius:50%;
+background:#000;
+color:#fff;
+align-items:center;
+justify-content:center;
+}
+
+
+/* Wedding Gift Clean */
+.gift-section{text-align:center;padding:60px 20px}
+.gift-open-btn{margin:20px auto;padding:12px 28px;border:none;background:#000;color:#fff;border-radius:6px;cursor:pointer}
+.gift-wrapper{display:none;max-width:360px;margin:20px auto}
+.gift-wrapper.active{display:block}
+.bank-card{background:#f7f7f7;border-radius:18px;padding:18px;margin-bottom:16px;position:relative;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+.bank-logo{position:absolute;top:16px;right:16px;width:60px}
+.chip{width:36px;height:26px;background:linear-gradient(135deg,#f7d774,#d6a948);border-radius:6px;margin-bottom:20px}
+.bank-number{letter-spacing:2px;font-size:15px}
+.bank-name{font-size:13px;color:#555}
+.copy-btn{position:absolute;right:14px;bottom:14px;border:none;background:#bdbdbd;padding:6px 12px;border-radius:8px;font-size:12px;cursor:pointer}
+.hidden{display:none}
+
+/* ===== WEDDING GIFT TOTAL LOCK (AUTO CLEAN) ===== */
+#wedding-gift,
+#wedding-gift *{box-sizing:border-box}
+
+#wedding-gift .gift-wrapper{
+  width:100%!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  margin:0 auto!important;
+  padding:16px 0!important;
+  float:none!important;
+  text-align:center!important;
+}
+
+#wedding-gift .gift-card{
+  width:90%!important;
+  max-width:340px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  background:#f2f2f2!important;
+  border-radius:18px!important;
+  padding:16px!important;
+  position:relative!important;
+  box-shadow:0 6px 16px rgba(0,0,0,.08)!important;
+  float:none!important;
+  left:auto!important;
+  right:auto!important;
+}
+
+#wedding-gift .gift-header{
+  display:flex!important;
+  justify-content:flex-end!important;
+}
+
+#wedding-gift .gift-logo{height:22px!important}
+
+#wedding-gift .gift-body{text-align:left!important;margin-top:10px!important}
+
+#wedding-gift .gift-number{font-size:14px!important;letter-spacing:2px!important;color:#555!important}
+#wedding-gift .gift-name{font-size:12px!important;color:#777!important;margin-top:4px!important}
+
+#wedding-gift .gift-copy{
+  position:absolute!important;
+  right:14px!important;
+  bottom:14px!important;
+  border:none!important;
+  background:#d1d1d1!important;
+  font-size:11px!important;
+  padding:6px 12px!important;
+  border-radius:8px!important;
+}

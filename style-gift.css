@@ -1,0 +1,66 @@
+
+.open-bank-btn{width:100%;padding:12px;border:none;border-radius:12px;background:#1c1c1c;color:#fff}
+#bank-list{overflow:hidden;max-height:0;transition:max-height .6s ease}
+#bank-list.show{max-height:1000px}
+.card{background:#fff;border-radius:14px;padding:14px;margin:12px 0;position:relative}
+.bank-logo{height:22px;margin-bottom:6px}
+.number{font-size:14px;letter-spacing:1.5px}
+.name{font-size:12px;color:#666}
+.copy-btn{position:absolute;right:12px;bottom:12px;font-size:11px}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#000;color:#fff;
+       padding:8px 14px;border-radius:20px;font-size:12px;opacity:0;transition:.3s}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(-10px)}
+
+/* ===== WEDDING GIFT TOTAL LOCK (AUTO CLEAN) ===== */
+#wedding-gift,
+#wedding-gift *{box-sizing:border-box}
+
+#wedding-gift .gift-wrapper{
+  width:100%!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  margin:0 auto!important;
+  padding:16px 0!important;
+  float:none!important;
+  text-align:center!important;
+}
+
+#wedding-gift .gift-card{
+  width:90%!important;
+  max-width:340px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  background:#f2f2f2!important;
+  border-radius:18px!important;
+  padding:16px!important;
+  position:relative!important;
+  box-shadow:0 6px 16px rgba(0,0,0,.08)!important;
+  float:none!important;
+  left:auto!important;
+  right:auto!important;
+}
+
+#wedding-gift .gift-header{
+  display:flex!important;
+  justify-content:flex-end!important;
+}
+
+#wedding-gift .gift-logo{height:22px!important}
+
+#wedding-gift .gift-body{text-align:left!important;margin-top:10px!important}
+
+#wedding-gift .gift-number{font-size:14px!important;letter-spacing:2px!important;color:#555!important}
+#wedding-gift .gift-name{font-size:12px!important;color:#777!important;margin-top:4px!important}
+
+#wedding-gift .gift-copy{
+  position:absolute!important;
+  right:14px!important;
+  bottom:14px!important;
+  border:none!important;
+  background:#d1d1d1!important;
+  font-size:11px!important;
+  padding:6px 12px!important;
+  border-radius:8px!important;
+}
